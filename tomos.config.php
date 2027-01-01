@@ -30,8 +30,8 @@ if (!is_string($tomosRoot) || trim($tomosRoot) === '') {
 
 return [
     'site' => [
-        'name' => $siteName,
-        'description' => '',
+        'name' => 'flatlineweb',
+        'description' => '正体不明のSE兼日曜研究者（情報学）の日記',
         'url' => $siteUrl,
         'base_path' => $basePath,
         'language' => 'ja',
